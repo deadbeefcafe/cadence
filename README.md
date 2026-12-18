@@ -2,6 +2,10 @@
 
 A native macOS screen-time observatory: an immersive, glass-and-aurora dashboard for the hours you actually spend on your Mac.
 
+**[⬇ Download Cadence for macOS (latest DMG)](https://github.com/deadbeefcafe/cadence/releases/latest/download/Cadence.dmg)** · [All releases](https://github.com/deadbeefcafe/cadence/releases) · [Source](https://github.com/deadbeefcafe/cadence)
+
+> Requires macOS 14+ (arm64). The build is ad-hoc signed: on first launch, right-click **Cadence** → **Open** (or run `xattr -dr com.apple.quarantine /Applications/Cadence.app`).
+
 ![Cadence — Today dashboard](docs/today.png)
 
 *Today: the Day Dial paints every session as a glowing arc, with rhythm bars, timeline, and top apps.*
