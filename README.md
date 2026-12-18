@@ -2,7 +2,13 @@
 
 A native macOS screen-time observatory: an immersive, glass-and-aurora dashboard for the hours you actually spend on your Mac.
 
-![icon](Resources/icon.icns)
+![Cadence — Today dashboard](docs/today.png)
+
+*Today: the Day Dial paints every session as a glowing arc, with rhythm bars, timeline, and top apps.*
+
+![Cadence — Ambient Mode](docs/ambient.jpg)
+
+*Ambient Mode (⌘⇧A): a full-screen cinematic clock wrapped in the day ring.*
 
 ## What it does
 
